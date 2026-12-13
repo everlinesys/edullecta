@@ -1,24 +1,27 @@
-# Edullecta React Website
+# Edullecta website
 
-React + Vite website for Edullecta — Education, Skills & Opportunities.
+A responsive React + Vite multi-page website for Edullecta.
+
+## Pages
+- `/` — Home
+- `/programmes` — Core programmes, with expandable programme details
+- `/experiences` — Special programmes and events
+- `/about` — About Edullecta and its approach
+- `/future-fest` — Edullecta Future Fest
+- `/contact` — Enquiry form demo
+
+## Brand direction
+The supplied Edullecta logo PDF is used as the source for the website logo. The site palette follows the logo: vibrant magenta/pink, black, and a warm gold accent, with light pink backgrounds.
 
 ## Run locally
-
 ```bash
 npm install
 npm run dev
 ```
 
 ## Build
-
 ```bash
 npm run build
 ```
 
-## Notes
-
-- The Edullecta logo is cropped directly from the supplied brochure artwork and used as the site logo.
-- The brochure image has been removed from the hero section.
-- The hero now uses a new Kerala/student image asset at `public/assets/hero-students.jpg`.
-- AOS (Animate On Scroll) is loaded from the official unpkg CDN and initialized from React.
-- The project intentionally runs Vite through Node (`node node_modules/vite/bin/vite.js`) to avoid Vercel executable-permission issues with `node_modules/.bin/vite`.
+The contact form is front-end demo behaviour only. Connect it to an email service or CRM before publishing. Configure the hosting provider to serve `index.html` for app routes (SPA fallback).
